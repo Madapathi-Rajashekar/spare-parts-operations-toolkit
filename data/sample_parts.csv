@@ -1,0 +1,21 @@
+sku,description,unit_cost_eur,annual_demand,stock_on_hand,last_movement,suppliers
+BRK-001,Brake pads (pair),12.50,2400,310,2026-12-20,SupplierA;SupplierB
+CHN-002,Chain 11-speed,18.90,1800,205,2026-12-18,SupplierA;SupplierC
+CAS-003,Cassette 11-42T,34.00,950,88,2026-12-15,SupplierB;SupplierC
+BAT-004,E-bike battery 500Wh,289.00,420,26,2026-12-19,SupplierD
+MOT-005,Mid-drive motor unit,449.00,180,9,2026-12-10,SupplierD
+TYR-006,Tyre 27.5x2.4,27.50,1300,140,2026-12-21,SupplierA;SupplierB;SupplierE
+TUB-007,Inner tube,4.20,5200,900,2026-12-22,SupplierA;SupplierE
+DSP-008,Display unit,79.00,260,31,2026-11-30,SupplierD;SupplierF
+CTL-009,Controller,119.00,150,12,2026-11-12,SupplierD
+GRS-010,Grips,6.80,800,0,2026-12-01,SupplierE
+SDL-011,Saddle,22.00,340,45,2026-08-14,SupplierB;SupplierE
+PED-012,Pedals (pair),14.60,620,58,2026-12-05,SupplierA;SupplierC
+CRK-013,Crankset,54.00,210,17,2026-10-02,SupplierC
+WHL-014,Front wheel 29in,89.00,95,6,2026-09-19,SupplierB
+FRK-015,Suspension fork,329.00,60,3,2026-07-25,SupplierF
+CBL-016,Shift cable set,3.90,2100,420,2026-12-17,SupplierA;SupplierE
+SNS-017,Speed sensor,16.40,480,39,2026-12-08,SupplierD;SupplierF
+CHG-018,Charger 4A,59.00,300,22,2026-11-27,SupplierD
+LGT-019,Front light,19.90,410,0,2026-06-30,SupplierE;SupplierF
+RCK-020,Rear rack,31.00,130,28,2026-05-16,SupplierB;SupplierE
